@@ -1,4 +1,5 @@
-emacs config with some useful feature
+emacs config with some useful features
+
 THIS IS A GOOGLE-ORIENTED ELISP CUSTOMIZATION(I HAVE NO ELISP DEV EXPERIENCE), ANY SUGGESTIONS WILL BE SINCERELY APPRECIATED!
 
 # features
